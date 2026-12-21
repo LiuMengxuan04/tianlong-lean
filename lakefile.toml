@@ -1,0 +1,10 @@
+name = "tianlong"
+version = "0.1.0"
+defaultTargets = ["Tianlong", "tianlong"]
+
+[[lean_lib]]
+name = "Tianlong"
+
+[[lean_exe]]
+name = "tianlong"
+root = "Main"
